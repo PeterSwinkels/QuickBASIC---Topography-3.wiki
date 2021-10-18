@@ -1,0 +1,4 @@
+Topography is a program I originally wrote back in 1997. While the program's functionality has remained almost completely unchanged the underlying code has almost completely been rewritten for clarity and in order to fix bugs.
+
+
+The program supports multiple languages. Code page 437 should be active for the proper representation of special characters. Languages can be added relatively easy by copying and modifying existing files. However be careful not to change a file's layout and make sure the editor used saves special characters in a manner suitable for display using the afore mentioned code page 437. Language specific files each have an extension matching the abbreviation for their respective language. Files not needed by the user can be safely removed. The file .\DATA\LNGUAGES.DAT should be updated when adding/removing language files.
