@@ -3,6 +3,8 @@ Topography is a program I originally wrote back in 1997 using Quick Basic 4.5. I
 
 The program supports multiple languages. Code page 437 should be active for the proper representation of special characters. Languages can be added relatively easy by copying and modifying existing files. However be careful not to change a file's layout and make sure the editor used saves special characters in a manner suitable for display using the afore mentioned code page 437. Language specific files each have an extension matching the abbreviation for their respective language. Files not needed by the user can be safely removed. The file .\DATA\LNGUAGES.DAT should be updated when adding/removing language files.
 
-The title file ...
+The title file is a text file with each line representing a row of tiles. Each tile is defined as a single hexadecimal digit representing it's color. With the exception of color index 0x05 (redefined as a shade of blue by the program) the default VGA palette is used.
 
 The program comes with several maps. Each map has several plain text language specific files containing the names of its locations. The position and type of location (capital/city/mountain(s)/ocean or sea/volcano) and whether its name is plural or single is stored in the file .\DATA\LOCATNS.DAT. These locations are grouped by their respective maps. These files can be modified using a text editor. However, the order and number of location entries must match those in the language specific files containing the locations' names. Topography is designed to support a total of 100 locations. If more are desired the program's code should be modified. Arrays in Quick Basic cannot be larger than 64 kb!
+
+The image files contain standard VGA (640x480x16) data meant to be loaded into an integer array using the BLOAD statement and drawn onto the screen using the PUT statement. The files with the *.msk extention are image masks.
