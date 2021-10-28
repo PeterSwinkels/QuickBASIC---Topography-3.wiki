@@ -8,3 +8,6 @@ The title file is a text file with each line representing a row of tiles. Each t
 The program comes with several maps. Each map has several plain text language specific files containing the names of its locations. The position and type of location (capital/city/mountain(s)/ocean or sea/volcano) and whether its name is plural or single is stored in the file .\DATA\LOCATNS.DAT. These locations are grouped by their respective maps. These files can be modified using a text editor. However, the order and number of location entries must match those in the language specific files containing the locations' names. Topography is designed to support a total of 100 locations. If more are desired the program's code should be modified. Arrays in Quick Basic cannot be larger than 64 kb!
 
 The image files contain standard VGA (640x480x16) data meant to be loaded into an integer array using the BLOAD statement and drawn onto the screen using the PUT statement. The files with the *.msk extention are image masks.
+
+NOTE:
+Even if you don't care for the program itself, it provides a reasonable demonstration of how to use the mouse in your Quick Basic programs.
