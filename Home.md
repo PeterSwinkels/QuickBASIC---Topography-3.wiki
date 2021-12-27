@@ -11,3 +11,6 @@ The image files contain standard VGA (640x480x16) data meant to be loaded into a
 
 NOTE:
 Even if you don't care for the program itself, it provides a reasonable demonstration of how to use the mouse in your Quick Basic programs.
+
+EDIT:
+I forgot to mention, the maps are pretty sketchy, not recommended for seriously learning topography.
