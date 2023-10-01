@@ -11,8 +11,20 @@ The program comes with several maps. Each map has several plain text language sp
 
 The image files contain standard VGA (640x480x16) data meant to be loaded into an integer array using the BLOAD statement and drawn onto the screen using the PUT statement. The files with the *.msk extention are image masks.
 
-NOTE:
-Even if you don't care for the program itself, it provides a reasonable demonstration of how to use the mouse in your Quick Basic programs.
+NOTES:
+-Even if you don't care for the program itself, it provides a reasonable demonstration of how to use the mouse in your Quick Basic programs.
 
-EDIT:
-I forgot to mention, the maps are pretty sketchy, not recommended for seriously learning topography.
+-The maps are pretty sketchy, not recommended for seriously learning topography.
+
+Quickstart guide:
+1. Install QuickBASIC 4.5 if required.
+
+2. Extract Topo3.bas and all the other files to a directory.
+
+3. Load QuickBASIC 4.5 using the "QB.EXE /ah /l" command.
+
+4. Load the Topo3.bas source file.
+
+5. Change the default directory to where Topo3.bas and the data files are.
+
+6. Press the F5 key.
