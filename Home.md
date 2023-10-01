@@ -27,4 +27,4 @@ Quickstart guide:
 
 5. Change the default directory to where Topo3.bas and the data files are.
 
-6. Press the F5 key.
+6. Press the F5 key to start the program.
